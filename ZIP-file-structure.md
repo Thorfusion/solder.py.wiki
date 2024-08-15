@@ -2,11 +2,14 @@
 * Mods (folder)
 	* [modslug] (folder)
 		* [modslug-ver].zip
+		* [modslug-ver].jar (if mod.jar)
+
 # Structure for zipped files
 * Example 1 (Regular mods):
 	* [modslug-mcver-modver].zip
-		* mods/
-			* modA-1.0.jar
+		* mods/ (folder inside zip)
+			* [modslug-mcver-modver].jar
+	* [modslug-mcver-modver].jar
 * Example 2 (Configs):
 	* [configpack-confver].zip
 		* config/
