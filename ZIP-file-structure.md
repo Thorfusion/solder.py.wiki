@@ -1,8 +1,7 @@
 # Structure for the mods folder at the solder server
-* Example 1
-	* Mods (folder)
-		* [modslug] (folder)
-			* [modslug-ver].zip
+* Mods (folder)
+	* [modslug] (folder)
+		* [modslug-ver].zip
 # Structure for zipped files
 * Example 1 (Regular mods):
 	* [modslug-mcver-modver].zip
