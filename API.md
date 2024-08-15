@@ -16,7 +16,7 @@ https://solder.technicpack.net/api/mod/{modname}
 Gives details about the mod and list of modversions
 
 
-## /api/mod/:modname/modversion
+## /api/mod/modname/modversion
 
 https://solder.technicpack.net/api/mod/{modname}/{modversion}
 
